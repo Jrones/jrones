@@ -14,7 +14,7 @@ skills (programming wise)
 some projects
 - live audio visualisers
 - live wallpapers
-- fast perlin noise
+- uttt mcts + network bot
 - terrain generation
 - llm: finetuning
 - discord bots
